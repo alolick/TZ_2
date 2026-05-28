@@ -1,0 +1,60 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta http-equiv="Content-Security-Policy" content="default-src * data: gap: https://ssl.gstatic.com; style-src * 'unsafe-inline'; script-src * 'unsafe-inline' 'unsafe-eval'">
+    <script src="cordova.js"></script>
+    <link rel="stylesheet" href="components/loader.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="components/loader.js"></script>
+    <script>
+        //
+        // TODO: Write JavaScript code here
+        //
+    </script>
+</head>
+<body>
+    <!-- TODO: Please edit here -->
+    <div class="img-box">
+        <img src="www/images/driver_razrez.jpg" width="300" height="300">
+    </div>
+    <div>
+        <button type="button" class="mobile-btn button_1" onclick="location.href='index.html'">
+            Назад
+        </button>
+    </div>
+    <form>
+        <p class="text-features">Нравится, что происходит?</p>
+        <input id="yes" type="radio" name="question" onclick = 'alert ("Уррррраааа!!!!!!!!!")'>
+        <label for="yes">Да</label>
+
+        <input id="no" type="radio" name="question" onclick = "alert ('Начни наслаждаться')">
+        <label for="no">Нет</label>
+    </form>
+    <form>
+        <label for="Review" class="text-features">Оставьте отзыв</label>
+        <input type="text" name="Review" placeholder="Нам всё нравится">
+    </form>
+    <form>
+        <label for="junk" class="text-features" >Зацени палитру цветов</label>
+        <input type="color" name="junk">
+    </form>
+    <form>
+        <label for="kal" class="text-features">Укажите свой день рождения (для статистики посещений)</label>
+        <input type="date" name="kal">
+    </form>
+    <p class="text-features">Сабвуфер</p>
+    <div id="img_rotate">
+        <img src="www/images/sab.png" width="300" height="300">
+    </div>
+    <p class="text-features">Колонки открытого типа</p>
+    <div  id="img_move">
+        <img src="www/images/otk_tip.jpg" width="300" height="200">
+    </div>
+        <div class="shape-container">
+            <p class="shape-label">Анимированная фигура</p>
+        <div id="magic-circle"></div>
+    </div>
+</body>
+</html>
